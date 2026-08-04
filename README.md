@@ -31,5 +31,4 @@ The primary features of this project include
 ├── fcn_histories.m          # Simulation data storage
 ├── fcn_plots.m              # Plotting utilities
 ├── fcn_animation.m          # 3D animation and video export
-├── fcn_diagnostics.m        # Simulation performance diagnostics
 └── integrate_state.m        # State integration
